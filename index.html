@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simply Static - Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 
+        HEADER SECTION
+    -->
+    <header class="site-header">
+        <!-- Top announcement bar -->
+        <div class="announcement-bar">
+            <div class="container">
+                <p><strong>Simply Static Studio</strong> Unhackable, lightning-fast, zero maintenance. Try free for 7 days.</p>
+                <a href="#" class="btn-small">Start Free Trial</a>
+            </div>
+        </div>
+
+        <!-- Main navigation -->
+        <nav class="main-nav">
+            <div class="container nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <div><img src="logo-dark.svg" alt="simplyStatic-logo"></div>
+                </div>
+
+                <!-- Navigation links (hidden on mobile) -->
+                <ul class="nav-links">
+                    <li><a href="#">Product</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Learn</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+
+                <!-- Right side actions -->
+                <div class="nav-actions">
+                    <a href="#" class="account-link">Account</a>
+                    <a href="#" class="btn-primary">Get Started</a>
+                </div>
+                <!-- Mobile menu button -->
+                <button class="mobile-menu-btn" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!--MAIN CONTENT-->
+    <main>
+        <!--HERO SECTION-->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Static WordPress.<br>Done Right.</h1>
+                    <p>Simply Static converts WordPress to static HTML. Keep the flexibility, add bulletproof security and instant performance.</p>
+                    <a href="#" class="btn-primary btn-large">Get Started Today</a>             
+                </div>
+                <!-- Video placeholder -->
+                <div class="video-wrapper">
+                    <div class="video-container">
+                        <video controls poster="thumbnail.jpg">
+                            <source src="simply-static-teaser.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- 
+            SOCIAL PROOF SECTION
+            Stats text and company logos
+        -->
+        <section class="social-proof">
+            <div class="container">
+                <p class="stats-text">
+                    With over <span class="highlight">40,000 active users</span> and over <span class="highlight">1,400,000 downloads</span>, 
+                    Simply Static is the <span class="highlight">most popular</span> static site generator for WordPress. 
+                    It's also trusted by industry-leading businesses.
+                </p>
+                <!-- Company logos using flexbox -->
+                <div class="logos-row">
+                    <div class="logo-item"><img src="microsoft-copy-1024x221.webp" alt="microsoft-logo" width="120" height="30" loading="lazy"></div>
+                    <div class="logo-item"><img src="unicef-logo.webp" alt="microsoft-logo" width="100" height="32" loading="lazy"></div>
+                    <div class="logo-item"><img src="rapid-logo-300x85.webp" alt="microsoft-logo" width="90" height="28" loading="lazy"></div>
+                    <div class="logo-item"><img src="hp-logo-150x150.webp" alt="microsoft-logo" width="28" height="20" loading="lazy"></div>
+                    <div class="logo-item"><img src="dash-logo-300x79.webp" alt="microsoft-logo" width="80" height="28" loading="lazy"></div>
+                    <div class="logo-item"><img src="postman-logo-300x80.webp" alt="microsoft-logo" width="120" height="32" loading="lazy"></div>
+                    <div class="logo-item"><img src="near-logo-300x77.webp" alt="microsoft-logo" width="80" height="28" loading="lazy"></div>
+                    <div class="logo-item"><img src="mailtrap-logo-300x79.webp" alt="microsoft-logo" width="110" height="28" loading="lazy"></div>
+                </div>
+            </div>
+        </section>
+        <!-- 
+            WHAT IS SECTION
+            4 feature cards in a grid
+            Using: CSS Grid for layout
+        -->
+        <section class="what-is">
+            <div class="container">
+                <header class="section-header">
+                    <h2>What is Static WordPress?</h2>
+                    <p>WordPress powers your content. Static files power your site. The best of both worlds for the best results.</p>
+                </header>
+                <!-- Feature cards using CSS Grid -->
+                <div class="features-grid">
+                    <!-- Card 1 -->
+                    <article class="feature-card">
+                        <div class="feature-icon icon-performance"></div>
+                        <h3>Performance</h3>
+                        <p>Forget expensive hosting, complex caching setups, and countless performance plugins. Static WordPress delivers instant page loads from a global CDN.</p>
+                    </article>
+                    <!-- Card 2 -->
+                    <article class="feature-card">
+                        <div class="feature-icon icon-security"></div>
+                        <h3>Security</h3>
+                        <p>No database, no login page, no vulnerabilities. Static sites can't be hacked the way traditional WordPress can. Rock-solid security by design.</p>
+                    </article>
+                    <!-- Card 3 -->
+                    <article class="feature-card">
+                        <div class="feature-icon icon-maintenance"></div>
+                        <h3>Zero Maintenance</h3>
+                        <p>Stop updating plugins every day. Stop worrying about security patches. Focus on your content while Simply Static handles the technical stuff.</p>
+                    </article>
+                    <!-- Card 4 -->
+                    <article class="feature-card">
+                        <div class="feature-icon icon-compatibility"></div>
+                        <h3>Full Compatibility</h3>
+                        <p>Keep using your favorite WordPress plugins – forms, SEO, page builders, and multilingual. Simply Static works with the tools you already love.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- 
+            SOLUTIONS SECTION
+            Two pricing cards side by side
+            Using: Flexbox for layout
+        -->
+        <section class="solutions">
+            <div class="container">
+                <header class="section-header solutions-header">
+                    <div>
+                        <h2>Choose your solution</h2>
+                        <p>Two products. Two different needs. Which one fits you?</p>
+                    </div>
+                    <a href="#" class="btn-primary">Compare Studio vs Pro</a>
+                </header>
+                <!-- Solution cards using flexbox -->
+                <div class="solutions-flex">
+                    <!-- Pro Card -->
+                    <article class="solution-card card-pro">
+                        <div class="solution-icon icon-code"><h2 class="inside-icon">{ }</h2></div>
+                        <h3>Simply Static Pro</h3>
+                        <p class="solution-subtitle">WordPress plugin for your own server</p>
+                        <p class="solution-desc">For developers and agencies who want maximum control and profit margins.</p>
+                        <a href="#" class="btn-primary">Get Simply Static Pro</a>
+                        <div class="feature-list">
+                            <h4>What you get:</h4>
+                            <ul>
+                                <li>WordPress Plugin</li>
+                                <li>Deploy to any platform (GitHub, AWS, Netlify, etc)</li>
+                                <li>Static-friendly forms & search</li>
+                                <li>Multilingual and Multisite support</li>
+                                <li>Complete technical control</li>
+                            </ul>
+                        </div>
+                        <div class="feature-list">
+                            <h4>Perfect for:</h4>
+                            <ul>
+                                <li>Developers managing multiple client sites</li>
+                                <li>Agencies with existing infrastructure</li>
+                                <li>Technical users who want flexibility</li>
+                                <li>Freelancers maximizing profit margins</li>
+                            </ul>
+                        </div>
+                        <div class="feature-list">
+                            <h4>Pricing:</h4>
+                            <ul>
+                                <li>$99/year per site</li>
+                                <li>$299/year unlimited sites</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <!-- Studio Card -->
+                    <article class="solution-card card-studio">
+                        <div class="solution-icon icon-cloud"></div>
+                        <h3>Simply Static Studio</h3>
+                        <p class="solution-subtitle">All-in-one managed WordPress hosting.</p>
+                        <p class="solution-desc">For businesses and content creators who want zero maintenance.</p>
+                        <a href="#" class="btn-primary btn-studio">Try Free for 7 Days – No Credit Card</a>
+                        
+                        <div class="feature-list list-dark">
+                            <h4>What you get:</h4>
+                            <ul>
+                                <li>Managed WordPress hosting</li>
+                                <li>Static site hosting on global CDN</li>
+                                <li>Automated backups & SSL</li>
+                                <li>One-click WordPress login</li>
+                                <li>Everything from Simply Static Pro</li>
+                            </ul>
+                        </div>
+                        <div class="feature-list list-dark">
+                            <h4>Perfect for:</h4>
+                            <ul>
+                                <li>Businesses running 1-5 websites</li>
+                                <li>Content creators who want simplicity</li>
+                                <li>Anyone who doesn't want to manage servers</li>
+                                <li>Teams who value convenience over control</li>
+                            </ul>
+                        </div>
+
+                        <div class="feature-list list-dark">
+                            <h4>Pricing:</h4>
+                            <ul>
+                                <li>From $15/month per site</li>
+                                <li>Agency plans available</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- 
+            TRUSTED BY SECTION
+            Audience cards and statistics
+        -->
+        <section class="trusted-by">
+            <div class="container">
+                <header class="section-header trusted-header">
+                    <div>
+                        <h2>Trusted by developers, agencies, and businesses</h2>
+                        <p>Trusted by over 40,000 developers, agencies, and businesses worldwide – from small businesses to big enterprises.</p>
+                    </div>
+                    <a href="#" class="btn-primary">Compare Studio vs Pro</a>
+                </header>
+                <!-- Audience cards using grid -->
+                <div class="audience-grid">
+                    <article class="audience-card">
+                        <div class="audience-icon icon-dev"></div>
+                        <h3>Developers</h3>
+                        <p>Fully automate Static WordPress and run an ultra-secure and fast blog or website from your local computer. You can even use WP-CLI to automate it.</p>
+                    </article>
+
+                    <article class="audience-card">
+                        <div class="audience-icon icon-agency"></div>
+                        <h3>Agencies</h3>
+                        <p>Deliver outstanding websites to your clients while ensuring that they are performant, secure, and don't need permanent maintenance.</p>
+                    </article>
+
+                    <article class="audience-card">
+                        <div class="audience-icon icon-creator"></div>
+                        <h3>Content Creators</h3>
+                        <p>Publish your next article or newsletter issue from anywhere in the world, knowing it will be delivered to your visitors in milliseconds.</p>
+                    </article>
+                </div>
+                <!-- Statistics using flexbox -->
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <span class="stat-number">40k</span>
+                        <span class="stat-label">Happy Users</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1500k</span>
+                        <span class="stat-label">Downloads</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.5/5</span>
+                        <span class="stat-label">User Rating</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Integrations</span>
+                    </div>
+                </div>
+
+                <!-- Logos row -->
+                <div class="logos-row">
+                    <div class="logo-item"><img src="microsoft-copy-1024x221.webp" alt="microsoft-logo" width="120" height="30" loading="lazy"></div>
+                    <div class="logo-item"><img src="unicef-logo.webp" alt="microsoft-logo" width="100" height="32" loading="lazy"></div>
+                    <div class="logo-item"><img src="rapid-logo-300x85.webp" alt="microsoft-logo" width="90" height="28" loading="lazy"></div>
+                    <div class="logo-item"><img src="hp-logo-150x150.webp" alt="microsoft-logo" width="28" height="20" loading="lazy"></div>
+                    <div class="logo-item"><img src="dash-logo-300x79.webp" alt="microsoft-logo" width="80" height="28" loading="lazy"></div>
+                    <div class="logo-item"><img src="postman-logo-300x80.webp" alt="microsoft-logo" width="120" height="32" loading="lazy"></div>
+                    <div class="logo-item"><img src="near-logo-300x77.webp" alt="microsoft-logo" width="80" height="28" loading="lazy"></div>
+                    <div class="logo-item"><img src="mailtrap-logo-300x79.webp" alt="microsoft-logo" width="110" height="28" loading="lazy"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+            TESTIMONIALS SECTION
+            Grid of review cards
+        -->
+        <section class="testimonials">
+            <div class="container">
+                <header class="section-header center-text">
+                    <h2>Hear from our happy Simply Static users</h2>
+                    <p>We helped thousands of people switch to Static WordPress. Read about their experience with us:</p>
+                </header>
+
+                <!-- Testimonials grid -->
+                <div class="testimonials-grid">
+                    
+                    <!-- Testimonial 1 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>I was having many issues with malware, but it ultimately led me to this static solution for WordPress sites, and I'm enjoying this new approach to developing WordPress projects quickly and securely.</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="andre-esteves-perrones-150x150.jpg" alt="andre-img"></div>
+                            <div class="author-info">
+                                <strong>Andre Esteves Perrone</strong>
+                                <span>Developer & Instructor</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonial 2 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>[...] Simply Static is a comprehensive solution for anyone looking to improve their WordPress site's performance, security, and cost-effectiveness. With the bonus of outstanding support from Patrick, it's a must-have for any WordPress user. Highly recommended!</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="maarten-emmerick.webp" alt="maarten-img"></div>
+                            <div class="author-info">
+                                <strong>Maarten Emmerink</strong>
+                                <span>Founder & CEO</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonial 3 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>As an agency, we work with many customers who come to us with either existing WordPress sites or new sites that are perfect candidates for static sites. Supporting static sites is a lighter lift on the agency site, and the customer wins on better security and typically better performance [...]</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="him-hankis-cb-150x150.jpg" alt="himHankis-img"></div>
+                            <div class="author-info">
+                                <strong>Jim Hankins</strong>
+                                <span>Founder & CEO</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonial 4 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>I ended up converting one WordPress site to static, and it was super simple. I had one question about GitHub access, which was answered quickly.</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="dan-holloran.webp" alt="dan-img"></div>
+                            <div class="author-info">
+                                <strong>Dan Holloran</strong>
+                                <span>Full-Stack-Developer</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonial 5 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>Publishing a Jamstack site from WordPress gives the best of both worlds—flexible content creation with a serverless website (we publish to S3).</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="Doug-headshot-Medium-150x150.jpeg" alt="scott-img"></div>
+                            <div class="author-info">
+                                <strong>Douglas Stein</strong>
+                                <span>Director of Engineering</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonial 6 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>Static sites have many benefits. The pro version has a good feature for a solid implementation. I've encountered a few edge cases, and their support has been prompt and professional.</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="scott-green.webp" alt="scott-img"></div>
+                            <div class="author-info">
+                                <strong>Scott Green</strong>
+                                <span>Founder & CEO</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonial 7 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>This is a great addition, as it allows a site to be hosted in S3/Cloudfront and prevents WordPress attacks.</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="kevin-withnall-150x150.webp" alt="kevin-img"></div>
+                            <div class="author-info">
+                                <strong>Kevin Withnall</strong>
+                                <span>CTO</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonial 8 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>WordPress is very useful but too insecure, unreliable, and slow to be used by critical sites without a solution like this. This way, we get the benefits of WordPress without the downsides.</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="joss__460x427-150x150.webp" alt="Jocelyn"></div>
+                            <div class="author-info">
+                                <strong>Jocelyn Earl</strong>
+                                <span>CTO</span>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonial 9 -->
+                    <article class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p>The plugin setup was easy and works great out of the box. The documentation is good, and support is great if needed, too!</p>
+                        <footer class="testimonial-footer">
+                            <div class="avatar"><img src="Herbert-2023.avif" alt="herbert-img"></div>
+                            <div class="author-info">
+                                <strong>Herbert Hoekstra</strong>
+                                <span>WordPress Developer</span>
+                            </div>
+                        </footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+            INTEGRATIONS SECTION
+            Plugin logos grid
+        -->
+        <section class="integrations">
+            <div class="container">
+                <header class="section-header center-text">
+                    <h2>Simply Static works with your favorite plugins</h2>
+                    <p>We keep integrating new plugins with Simply Static to make it easier than ever before to run Static WordPress.</p>
+                </header>
+
+                <!-- Integrations grid -->
+                <div class="integrations-grid">
+                    <div class="integration-item"><img src="wpforms-logo.png" alt="wpform"></div>
+                    <div class="integration-item"><img src="gravity-forms-logo.png" alt="gravity"></div>
+                    <div class="integration-item"><img src="fluent-forms-logo.png" alt="fluent"></div>
+                    <div class="integration-item"><img src="ws-form-logo.png" alt="ws"></div>
+                    <div class="integration-item"><img src="elementor-logo.png" alt="elementor"></div>
+                    <div class="integration-item"><img src="bricks-logo.png" alt="bricks"></div>
+                    <div class="integration-item"><img src="bricks-logo.png" alt="brizy"></div>
+                    <div class="integration-item"><img src="yoast-logo.png" alt="yoast"></div>
+                    <div class="integration-item"><img src="rankmath-logo.png" alt="rankmath"></div>
+                    <div class="integration-item"><img src="aioseo-logo.png" alt="aioseo"></div>
+                    <div class="integration-item"><img src="seopress-logo.png" alt="seopress"></div>
+                    <div class="integration-item"><img src="wpml-logo.png" alt="wpml"></div>
+                    <div class="integration-item"><img src="jetpack-logo.png" alt="jetpack"></div>
+                    <div class="integration-item"><img src="polylang-logo.png" alt="polylang"></div>
+                    <div class="integration-item"><img src="shortpixel-logo.png" alt="shortpixel"></div>
+                    <div class="integration-item"><img src="complianz-logo.png" alt="complianz"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+            CTA SECTION
+            Final call to action
+        -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Ready to Make WordPress Fast,<br>Secure, and Maintenance-Free?</h2>
+                <p>Choose the solution that fits your needs.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn-dark">Simply Static Pro</a>
+                    <a href="#" class="btn-dark">Simply Static Studio</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 
+        FOOTER
+        Site footer with links
+        Using: <footer> semantic tag
+    -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1 -->
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">Legal Disclosure</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">VDP Program</a></li>
+                        <li><a href="#">Data Privacy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Changelogs</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Glossary</a></li>
+                        <li><a href="#">Account</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="footer-column">
+                    <h4>Static WordPress</h4>
+                    <ul>
+                        <li><a href="#">WordPress to Static</a></li>
+                        <li><a href="#">Headless WordPress</a></li>
+                        <li><a href="#">Performance Boost</a></li>
+                        <li><a href="#">Security Benefits</a></li>
+                    </ul>
+                </div>
+                <!-- Column 4 -->
+                <div class="footer-column">
+                    <h4>Compare</h4>
+                    <ul>
+                        <li><a href="#">WP2Static vs Simply Static</a></li>
+                        <li><a href="#">HardyPress vs Simply Static</a></li>
+                        <li><a href="#">Strattic vs Simply Static</a></li>
+                        <li><a href="#">All Comparisons</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
